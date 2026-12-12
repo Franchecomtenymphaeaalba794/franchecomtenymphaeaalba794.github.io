@@ -64,7 +64,7 @@ node site/build.mjs   # ثم commit وpush، وGitHub Pages ينشر من main
 
 ## المحتوى والأرقام
 
-- لا أرقام ولا إنجازات غير موثقة. كل رقم مأخوذ من الكود: 194 نقطة API و31 جدولًا و25 تقريرًا في Logistox، و34 صفحة إدارة و8 نقاط API و9 جداول في Dar Analytics، و67 جدولًا و22 وحدة API و126 اختبار باك-إند في دفتر كلاود (ديسمبر 2026).
+- لا أرقام ولا إنجازات غير موثقة. كل رقم مأخوذ من الكود: 194 نقطة API و31 جدولًا و25 تقريرًا في Logistox، و34 صفحة إدارة و8 نقاط API و9 جداول في Dar Analytics، و67 جدولًا و23 وحدة API و129 اختبار باك-إند في دفتر كلاود (ديسمبر 2026).
 - دفتر كلاود قيد التطوير، والصفحة تقول ذلك صراحةً ولا تدّعي أنه منشور.
 - الثيمات: `midnight` و`obsidian` و`light` و`warm`. الاختيار يتخزن في المتصفح، وأول زيارة تتبع إعداد النظام.
 
@@ -122,7 +122,7 @@ node site/build.mjs   # then commit and push; GitHub Pages publishes from main
 
 ## Content and numbers
 
-- No undocumented figures. Every number is measured on the code: 194 API endpoints, 31 tables and 25 reports in Logistox; 34 admin pages, 8 API endpoints and 9 tables in Dar Analytics; 67 tables, 22 API modules and 126 backend tests in Daftar Cloud (December 2026).
+- No undocumented figures. Every number is measured on the code: 194 API endpoints, 31 tables and 25 reports in Logistox; 34 admin pages, 8 API endpoints and 9 tables in Dar Analytics; 67 tables, 23 API modules and 129 backend tests in Daftar Cloud (December 2026).
 - Daftar Cloud is in active development, and its page says so instead of implying it ships today.
 - Themes: `midnight`, `obsidian`, `light` and `warm`. The choice is stored in the browser, and a first visit follows the system setting.
 

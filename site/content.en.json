@@ -253,11 +253,11 @@
       "k": "database tables"
      },
      {
-      "v": "22",
+      "v": "23",
       "k": "API modules"
      },
      {
-      "v": "126",
+      "v": "129",
       "k": "backend tests"
      }
     ],
@@ -347,13 +347,15 @@
       "items": [
        "Employees and a monthly run with insurance, tax, overtime and bonuses",
        "Automatic posting to the ledger",
-       "The run has no document number yet, and the document-range endpoint reports it as unnumbered instead of inventing a series"
+       "The run is numbered at posting from its own PAY- series, and a draft carries a temporary reference so it leaves no hole in the posted sequence",
+       "The document range covers payroll like every other type, so no document type is left unnumbered"
       ]
      },
      {
       "t": "Statements and reporting",
       "items": [
        "Customer and supplier statements built from the control account itself (1110 for customers, 2101 for suppliers), detailed, summary and printable",
+       "The printed statement in his reference format: an Arabic description of the movement, a two-tier header for the account movement and the balance, and columns for م, entry number, document, description, debit, credit and balance",
        "The statement reconciles to the control account by construction, and a test asserts it",
        "Trial balance, income statement, balance sheet, cash flow, aging and general ledger",
        "Sales and purchases by period, stock valuation, product performance, branch profitability, cost-centre statement",
@@ -362,12 +364,22 @@
       ]
      },
      {
+      "t": "Printed documents",
+      "items": [
+       "One letterhead drawn by one component for every document and report: company name, legal name, tax number, address, two phones, commercial register and logo, all of it the company's own data",
+       "A letterhead settings screen with a live preview, and changing it writes no journal entry, asserted against the trial balance",
+       "An entry stamp on the document: مدخل, the entry moment, and the name of the employee who entered it, kept distinct from the sales rep",
+       "The customer statement prints through that same letterhead instead of a header of its own"
+      ]
+     },
+     {
       "t": "Numbering and documents",
       "items": [
        "A sequence per document type, or per family of types sharing one series",
        "Prefix, padding, yearly reset and starting number, optionally per branch",
        "Numbers taken at posting, with drafts carrying a temporary reference so an unposted draft leaves no hole in the posted sequence",
-       "A document-range endpoint returning rows in number order with a gap check that reports missing, draft and voided numbers"
+       "A document-range endpoint returning rows in number order with a gap check that reports missing, draft and voided numbers",
+       "In progress: stock adjustment, the last path without a number, becomes a numbered document with its own series"
       ]
      },
      {
@@ -394,7 +406,8 @@
      {
       "t": "In progress now",
       "items": [
-       "Printed documents in the Egyptian company format: one shared letterhead across every document and report, and an entry stamp recording the date, the time and the employee who entered the document",
+       "The invoice and return layout in his format: the columns and boxes, the previous balance, the current balance and the net, and the amount in words in pounds and piastres",
+       "The voucher-sheet format, and rolling the letterhead and the entry stamp onto the remaining documents and reports",
        "The document-range screen: preview, click-through and two print modes. The API is ready; the screen is not built yet",
        "The rest of the reporting set: VAT, cashbox and bank, stock movement, returns, expenses, payroll, equity statement, ratios"
       ]
