@@ -38,6 +38,7 @@
 
 - كل نصوص الموقع في `site/content.ar.json` و`site/content.en.json`، وكل جملة عربية جانبها نسخة إنجليزية بنفس المعنى.
 - `node site/build.mjs` يحقن النصوص في حزمة التطبيق، ويكتب حزمة جديدة باسم مشتق من محتواها، ويعيد توليد صفحة كل مسار و`404.html` و`sitemap.xml` من نفس البيانات.
+- صفحة المشروع تقرأ قدرات المنصة من `groups` (المبني) و`nextGroups` (قيد التنفيذ والتوجه) في عنصر المشروع، وتُعرض بطاقاتٍ مجمّعة بدل قائمة واحدة.
 - التطبيق نفسه يُنشر كحزمة مبنية في `assets/`؛ ما يُحرَّر في هذا الريبو هو النصوص وتوليد الصفحات.
 - النشر من الفرع `main` على GitHub Pages مباشرة، بلا سيرفر ولا قاعدة بيانات.
 
@@ -95,6 +96,7 @@ Every route is written as its own `index.html`, so a direct visit or a refresh w
 
 - All copy lives in `site/content.ar.json` and `site/content.en.json`; every Arabic line has an English twin with the same meaning.
 - `node site/build.mjs` injects the copy into the app bundle, writes a new content-hashed bundle, and regenerates every page shell, `404.html` and `sitemap.xml` from the same data.
+- A project page reads its capability groups from `groups` (built) and `nextGroups` (in progress and planned) on the project item, and renders them as grouped cards instead of one long list.
 - The app itself ships as a built bundle in `assets/`; what this repository edits is the copy and the page generation.
 - Deployment is from `main` on GitHub Pages: no server, no database.
 

@@ -67,7 +67,9 @@
   "objective": "Objective",
   "role": "My contribution",
   "features": "Features",
-  "facts": "Numbers from the code"
+  "facts": "Numbers from the code",
+  "capabilities": "Built capabilities",
+  "direction": "In progress and direction"
  },
  "brand": "BURNMYWALLET",
  "hero": {
@@ -236,14 +238,10 @@
     "objective": "A cloud accounting and ERP platform for several companies at once, Arabic first, for small and mid-sized businesses, distributors, retailers and light manufacturing. One posting engine sits under all of it: every invoice, voucher, goods receipt or payroll run becomes exactly one balanced journal entry, and every figure in every report is read back from posted entries and posted stock movements.",
     "role": "I am building the platform end to end: the design, the database, the posting engine, the API, the web client and the tests.",
     "built": [
-     "One posting engine under every module: no entry is stored unless its two sides balance, a posted entry cannot be edited or deleted and is corrected by a linked reversal, and a closed period takes no postings",
-     "A hierarchical chart of accounts, a general ledger with opening balance, movement and closing, drill-through from trial balance to entry to the document that created it, and cost centres inherited from the branch whose allocations post a real entry",
-     "The full sales chain (quotation, order, delivery note, invoice, receipt) and the full purchase chain (request, approval, order, goods receipt, supplier invoice, payment)",
-     "Treasury with receipts, payments and transfers, post-dated cheques kept off the ledger until they clear, and revenue and expense vouchers with cost centres",
-     "Inventory on an append-only movement ledger, valued at weighted average and FIFO, with transfers between warehouses, stocktaking and adjustments",
-     "Customer and supplier statements built from the control account, reports that compare against the previous period and the same period last year, and KPIs read from the same entries",
-     "Document numbers taken at posting, with configurable series per type, branch and year, and a gap check that reports missing, draft and voided numbers",
-     "Several companies on one platform, with tenant isolation on every request, Argon2 and JWT, per-module permissions and an audit log"
+     "One posting engine under every module",
+     "One platform for several companies and branches",
+     "From sales and purchasing through treasury, inventory and payroll",
+     "Every figure in every report read from posted entries and posted movements"
     ],
     "facts": [
      {
@@ -263,7 +261,155 @@
       "k": "backend tests"
      }
     ],
-    "note": "In active development: printed documents in the Egyptian company format are still in progress. Figures measured on the code on 12 December 2026; the repository is private."
+    "note": "In active development: printed documents in the Egyptian company format are still in progress. Figures measured on the code on 12 December 2026; the repository is private.",
+    "groups": [
+     {
+      "t": "Platform and multi-tenancy",
+      "items": [
+       "One platform serving several companies, with every table in the database scoped to its company",
+       "The company is resolved from the caller on every request, and a foreign company id returns 404 instead of data",
+       "Registering a company creates its branch, chart of accounts, cashbox, bank account, warehouse and trial subscription in one transaction",
+       "Several branches under one company, and every entry carries its branch",
+       "Subscription plans with limits enforced in code, and subscription state read from one source",
+       "Web client in React and TypeScript, Arabic RTL and English LTR, light and dark"
+      ]
+     },
+     {
+      "t": "Chart of accounts and its settings",
+      "items": [
+       "A hierarchical chart: a child account extends its parent and sits one level deeper",
+       "Per account: type and nature, group or postable, currency, tax linkage (VAT input and output), allowed branches, and whether a cost centre is required",
+       "Type and nature freeze after the first movement, and the API names the correct path instead of allowing a silent reclassification",
+       "An opening balance with its own lock, and contra accounts that reduce their section by nature rather than by sign"
+      ]
+     },
+     {
+      "t": "Journal, general ledger and periods",
+      "items": [
+       "Manual and automatic entries: draft, post, reverse",
+       "No entry is stored unless its two sides balance, each line carries one side, and no line is zero or negative",
+       "A posted entry cannot be edited or deleted; corrections are linked reversals, and both stay visible in the ledger",
+       "General ledger with opening balance, movement and closing per account, filtered by branch and date",
+       "Fiscal years and monthly periods in open, closed and locked states, with posting refused into a closed period",
+       "Drill-through from trial balance to account ledger, from a line to its entry, and from the entry to the document that created it"
+      ]
+     },
+     {
+      "t": "Cost centres",
+      "items": [
+       "A dimension on the journal line, inherited from the branch when none is given, and an account that requires one refuses the entry without it",
+       "Allocation rules that post a real entry: the account is debited per target centre and credited for the source one, so the balance is untouched",
+       "A cost-centre statement whose net equals the income statement's net profit, asserted by a test",
+       "An unallocated report listing everything not yet charged to a centre"
+      ]
+     },
+     {
+      "t": "Sales chain",
+      "items": [
+       "Quotation, then sales order, then delivery note that moves stock and costs the goods, then invoice that recognises revenue and output VAT without a second stock movement, then receipt",
+       "Credit limits and payment terms checked at posting",
+       "Sales returns restock the item and reverse the revenue",
+       "Cancellation by reversal, never by deletion",
+       "Tax-inclusive or tax-exclusive pricing, with line discounts and document discounts"
+      ]
+     },
+     {
+      "t": "Purchase chain",
+      "items": [
+       "Purchase request: draft, then submitted, then approved, with no ledger effect",
+       "Purchase order, then goods receipt that brings inventory against the goods-received-not-invoiced account",
+       "Supplier invoice that clears the receipt account and recognises input VAT and the payable",
+       "Landed costs capitalised into inventory, and purchase returns",
+       "Supplier payment allocated against invoices"
+      ]
+     },
+     {
+      "t": "Treasury, banks and cheques",
+      "items": [
+       "Cashboxes and bank accounts, receipts and payments allocated to invoices with partial payments",
+       "Internal transfers between cashboxes and banks, and a treasury summary",
+       "Post-dated cheques that stay off the ledger until they clear",
+       "Revenue and expense vouchers with cost centres"
+      ]
+     },
+     {
+      "t": "Inventory",
+      "items": [
+       "Products, units, categories and warehouses",
+       "An append-only movement ledger, with quantities derived from it rather than stored as a typed number",
+       "Weighted average and FIFO valuation, with FIFO layers derived rather than stored",
+       "Transfers between warehouses, stocktaking and adjustments",
+       "Reorder points compared company-wide per product"
+      ]
+     },
+     {
+      "t": "Payroll",
+      "items": [
+       "Employees and a monthly run with insurance, tax, overtime and bonuses",
+       "Automatic posting to the ledger",
+       "The run has no document number yet, and the document-range endpoint reports it as unnumbered instead of inventing a series"
+      ]
+     },
+     {
+      "t": "Statements and reporting",
+      "items": [
+       "Customer and supplier statements built from the control account itself (1110 for customers, 2101 for suppliers), detailed, summary and printable",
+       "The statement reconciles to the control account by construction, and a test asserts it",
+       "Trial balance, income statement, balance sheet, cash flow, aging and general ledger",
+       "Sales and purchases by period, stock valuation, product performance, branch profitability, cost-centre statement",
+       "Every figure compared against the previous period and the same period last year, with absolute variance, percentage and direction",
+       "Dashboard KPIs read from the same entries, with a test asserting the KPI equals its report"
+      ]
+     },
+     {
+      "t": "Numbering and documents",
+      "items": [
+       "A sequence per document type, or per family of types sharing one series",
+       "Prefix, padding, yearly reset and starting number, optionally per branch",
+       "Numbers taken at posting, with drafts carrying a temporary reference so an unposted draft leaves no hole in the posted sequence",
+       "A document-range endpoint returning rows in number order with a gap check that reports missing, draft and voided numbers"
+      ]
+     },
+     {
+      "t": "Users, permissions and approvals",
+      "items": [
+       "Argon2 hashing and JWT access tokens with rotating refresh tokens and reuse detection",
+       "Ten default roles with per-module permissions, and branch-level restriction",
+       "Login attempt tracking and account lockout",
+       "Approval rules per document type with a minimum amount, and a posting guard that cannot be bypassed from any path"
+      ]
+     },
+     {
+      "t": "Audit trail and reliability",
+      "items": [
+       "An audit log on creation, posting, reversal, period locking and role changes, with user, IP and payload",
+       "Idempotency keys on financial writes: a retried request returns the original document instead of a duplicate",
+       "Money as Decimal end to end and NUMERIC(20,6) in the database, with no floating point",
+       "Attachments with a SHA-256 hash, a size limit, a MIME whitelist and a per-company directory",
+       "Excel and PDF export for trial balance, income statement, balance sheet, aging and stock valuation, from the same data as the API, with Arabic RTL in Excel sheets"
+      ]
+     }
+    ],
+    "nextGroups": [
+     {
+      "t": "In progress now",
+      "items": [
+       "Printed documents in the Egyptian company format: one shared letterhead across every document and report, and an entry stamp recording the date, the time and the employee who entered the document",
+       "The document-range screen: preview, click-through and two print modes. The API is ready; the screen is not built yet",
+       "The rest of the reporting set: VAT, cashbox and bank, stock movement, returns, expenses, payroll, equity statement, ratios"
+      ]
+     },
+     {
+      "t": "Planned, not started",
+      "items": [
+       "Coding screens for every master-data entity with standardised action buttons",
+       "Batch, serial and expiry tracking",
+       "Automatic year-end closing, and multi-currency posting",
+       "Super-admin console, and row-level security",
+       "On-premise licensing and updates, and a mobile sales app"
+      ]
+     }
+    ]
    },
    {
     "id": "logistox",
