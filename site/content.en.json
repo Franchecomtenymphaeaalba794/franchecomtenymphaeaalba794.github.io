@@ -1,0 +1,510 @@
+{
+ "dir": "ltr",
+ "langLabel": "عربي",
+ "themeLabel": "Theme",
+ "themes": {
+  "midnight": "Midnight",
+  "obsidian": "Obsidian",
+  "light": "Daylight",
+  "warm": "Warm"
+ },
+ "nav": [
+  {
+   "path": "/",
+   "label": "Home"
+  },
+  {
+   "path": "/work/",
+   "label": "Work"
+  },
+  {
+   "path": "/stack/",
+   "label": "Stack"
+  },
+  {
+   "path": "/about/",
+   "label": "About"
+  },
+  {
+   "path": "/contact/",
+   "label": "Contact"
+  }
+ ],
+ "meta": {
+  "home": {
+   "title": "Independent Software Engineer",
+   "description": "Independent software engineer. I am building Daftar Cloud, a multi-tenant cloud accounting and ERP platform, alongside web platforms, inventory and sales systems and financial reporting."
+  },
+  "work": {
+   "title": "Work",
+   "description": "Four web systems: Daftar Cloud in active development, and three delivered: Logistox, Stock-Movement and Dar Analytics. Each with its objective, stack and figures from the code."
+  },
+  "stack": {
+   "title": "Stack and numbers",
+   "description": "Python, FastAPI, SQLAlchemy, PostgreSQL, PHP, MySQL and JavaScript, with figures measured on the code itself."
+  },
+  "about": {
+   "title": "About",
+   "description": "How I build company systems, and the systems in the order I built them."
+  },
+  "contact": {
+   "title": "Contact",
+   "description": "WhatsApp, email, and a form that opens your mail app with the message ready."
+  },
+  "notFound": {
+   "title": "Page not found",
+   "description": "The link you opened does not exist on this site.",
+   "cta": "Back to home"
+  }
+ },
+ "home": {
+  "workCta": "All projects",
+  "ctaTitle": "Have a system that needs building?",
+  "ctaText": "Tell me what the system runs on, and I will come back with the stack and the steps.",
+  "ctaBtn": "Start a project"
+ },
+ "projectLabels": {
+  "objective": "Objective",
+  "role": "My contribution",
+  "features": "Features",
+  "facts": "Numbers from the code"
+ },
+ "brand": "BURNMYWALLET",
+ "hero": {
+  "brand": "BURNMYWALLET",
+  "role": "Independent Software Engineer",
+  "headline": "I Build Software That Powers Businesses.",
+  "tagline": "I am building Daftar Cloud, a multi-tenant cloud accounting and ERP platform.",
+  "lead": "Web platforms, Windows software for inventory and accounting, and Android apps, from the database to the interface.",
+  "ctaPrimary": "Explore My Work",
+  "ctaSecondary": "Start a Project",
+  "stats": [
+   {
+    "v": 194,
+    "k": "API endpoints"
+   },
+   {
+    "v": 34,
+    "k": "admin pages"
+   },
+   {
+    "v": 25,
+    "k": "PDF and Excel reports"
+   }
+  ],
+  "statsNote": "From the Logistox and Dar Analytics code.",
+  "panelTitle": "The stack I work in",
+  "panelStack": [
+   "Python",
+   "FastAPI",
+   "PostgreSQL",
+   "React · TypeScript",
+   "MySQL",
+   "PHP",
+   "JavaScript",
+   "REST APIs"
+  ],
+  "panelLine": "Every system is built end to end: database, API, interface and reports.",
+  "nodes": [
+   "data",
+   "service",
+   "interface"
+  ]
+ },
+ "specialties": {
+  "eyebrow": "Specialties",
+  "title": "Web, desktop and Android",
+  "sub": "The work below is web. Desktop and Android are services I offer too.",
+  "cards": [
+   {
+    "id": "web",
+    "key": "WEB",
+    "title": "Web Platforms",
+    "en": "Web Platforms",
+    "desc": "Company sites, business platforms, admin dashboards and stores, with a fast interface, a REST API and a database.",
+    "points": [
+     "Company sites and business platforms",
+     "Admin dashboards and stores",
+     "REST APIs and databases",
+     "SaaS applications"
+    ],
+    "note": "Published work",
+    "state": "live"
+   },
+   {
+    "id": "desktop",
+    "key": "DESKTOP",
+    "title": "Business Software",
+    "en": "Business Software",
+    "desc": "Inventory and warehouse software, accounting and finance software, ERP systems, and Windows apps that run offline-first.",
+    "points": [
+     "Inventory and warehouses",
+     "Accounting, finance and ERP",
+     "Windows applications",
+     "Offline-first with sync"
+    ],
+    "note": "Service available",
+    "state": "service"
+   },
+   {
+    "id": "android",
+    "key": "ANDROID",
+    "title": "Android Apps",
+    "en": "Android Apps",
+    "desc": "Business management and inventory apps, productivity tools, API-connected apps, with clean Android interfaces.",
+    "points": [
+     "Business and inventory apps",
+     "Productivity tools",
+     "API-connected apps",
+     "Android interfaces"
+    ],
+    "note": "Service available",
+    "state": "service"
+   }
+  ]
+ },
+ "about": {
+  "eyebrow": "About",
+  "title": "Systems on real data",
+  "p": [
+   "I am Abdelrahman Khamis, an independent software engineer working under the name BURNMYWALLET. I build the systems companies run on: inventory and sales, the documentary cycle, and financial reporting. I am currently building Daftar Cloud, a multi-tenant cloud accounting and ERP platform.",
+   "I write the system from the database up: Python and FastAPI with PostgreSQL and SQLAlchemy in Daftar Cloud, MySQL in the earlier systems, and a PHP edition. Invoicing and item movement, PDF and Excel reporting, user permissions and an audit log.",
+   "The work continues inside the documentary cycle: treasury, payroll, receivables and collections, costing and pricing, and KPIs."
+  ],
+  "points": [
+   {
+    "t": "Data first",
+    "d": "I start from the data the company actually works on, then build the interface and the reports."
+   },
+   {
+    "t": "Permissions by design",
+    "d": "User permissions and audit logging are part of the design, not a later addition."
+   },
+   {
+    "t": "Reports from the same data",
+    "d": "Reports come out of the database itself, so there are no separate copies of the same figure."
+   }
+  ]
+ },
+ "work": {
+  "eyebrow": "Work",
+  "title": "Systems I built",
+  "sub": "Three delivered systems, and a fourth in active development. Pick a platform.",
+  "filters": [
+   {
+    "id": "all",
+    "label": "All"
+   },
+   {
+    "id": "web",
+    "label": "Web Applications"
+   },
+   {
+    "id": "desktop",
+    "label": "Desktop Software"
+   },
+   {
+    "id": "android",
+    "label": "Android Applications"
+   }
+  ],
+  "platformLabels": {
+   "web": "Web",
+   "desktop": "Desktop",
+   "android": "Android"
+  },
+  "readMore": "Read the case",
+  "back": "All projects",
+  "prev": "Previous project",
+  "next": "Next project",
+  "emptyTitle": "No published projects on this platform yet.",
+  "emptyText": "The service is available. Get in touch if you have a project on this platform.",
+  "items": [
+   {
+    "id": "daftar",
+    "platform": "web",
+    "slug": "daftar-cloud",
+    "name": "Daftar Cloud",
+    "sub": "Multi-tenant cloud accounting and ERP platform, in active development",
+    "stack": [
+     "Python",
+     "FastAPI",
+     "SQLAlchemy 2",
+     "PostgreSQL",
+     "React · TypeScript"
+    ],
+    "objective": "A cloud accounting and ERP platform for several companies at once, Arabic first, for small and mid-sized businesses, distributors, retailers and light manufacturing. One posting engine sits under all of it: every invoice, voucher, goods receipt or payroll run becomes exactly one balanced journal entry, and every figure in every report is read back from posted entries and posted stock movements.",
+    "role": "I am building the platform end to end: the design, the database, the posting engine, the API, the web client and the tests.",
+    "built": [
+     "One posting engine under every module: no entry is stored unless its two sides balance, a posted entry cannot be edited or deleted and is corrected by a linked reversal, and a closed period takes no postings",
+     "A hierarchical chart of accounts, a general ledger with opening balance, movement and closing, drill-through from trial balance to entry to the document that created it, and cost centres inherited from the branch whose allocations post a real entry",
+     "The full sales chain (quotation, order, delivery note, invoice, receipt) and the full purchase chain (request, approval, order, goods receipt, supplier invoice, payment)",
+     "Treasury with receipts, payments and transfers, post-dated cheques kept off the ledger until they clear, and revenue and expense vouchers with cost centres",
+     "Inventory on an append-only movement ledger, valued at weighted average and FIFO, with transfers between warehouses, stocktaking and adjustments",
+     "Customer and supplier statements built from the control account, reports that compare against the previous period and the same period last year, and KPIs read from the same entries",
+     "Document numbers taken at posting, with configurable series per type, branch and year, and a gap check that reports missing, draft and voided numbers",
+     "Several companies on one platform, with tenant isolation on every request, Argon2 and JWT, per-module permissions and an audit log"
+    ],
+    "facts": [
+     {
+      "v": "1",
+      "k": "posting engine for every module"
+     },
+     {
+      "v": "67",
+      "k": "database tables"
+     },
+     {
+      "v": "22",
+      "k": "API modules"
+     },
+     {
+      "v": "126",
+      "k": "backend tests"
+     }
+    ],
+    "note": "In active development: printed documents in the Egyptian company format are still in progress. Figures measured on the code on 12 December 2026; the repository is private."
+   },
+   {
+    "id": "logistox",
+    "platform": "web",
+    "slug": "logistox",
+    "name": "Logistox",
+    "sub": "Inventory and sales system",
+    "stack": [
+     "Python",
+     "FastAPI",
+     "MySQL",
+     "Mako"
+    ],
+    "objective": "One system that runs the warehouse and the sales, and produces reports from the same data.",
+    "role": "I wrote the whole system: database, API, interface and reports.",
+    "built": [
+     "Item movement, invoices and balances",
+     "25 PDF and Excel reports",
+     "User permissions, audit log and backups",
+     "HTML, CSS and JavaScript front end on Mako templates"
+    ],
+    "facts": [
+     {
+      "v": "194",
+      "k": "API endpoints"
+     },
+     {
+      "v": "31",
+      "k": "database tables"
+     },
+     {
+      "v": "25",
+      "k": "PDF and Excel reports"
+     }
+    ],
+    "note": "Private repo for now."
+   },
+   {
+    "id": "stock",
+    "platform": "web",
+    "slug": "stock-movement",
+    "name": "Stock-Movement",
+    "sub": "Warehouse and inventory management system",
+    "stack": [
+     "PHP",
+     "MySQL",
+     "JavaScript",
+     "HTML · CSS"
+    ],
+    "objective": "A multi-warehouse inventory system: item movement, receipts and issues, transfers between warehouses, and stocktaking.",
+    "role": "I wrote the whole system: the database, the backend with its controllers and services, and the Arabic interface.",
+    "built": [
+     "Multiple warehouses and transfers between them",
+     "Receipts, issues and returns",
+     "Stocktaking and stock adjustments",
+     "Roles, permissions, audit log and login history",
+     "Notifications, backups and settings"
+    ],
+    "facts": [
+     {
+      "v": "28",
+      "k": "database tables"
+     },
+     {
+      "v": "52",
+      "k": "PHP files"
+     },
+     {
+      "v": "34.5",
+      "k": "k lines of PHP"
+     },
+     {
+      "v": "23",
+      "k": "controllers"
+     }
+    ],
+    "note": "Private repo for now."
+   },
+   {
+    "id": "dar",
+    "platform": "web",
+    "slug": "dar-analytics",
+    "name": "Dar Analytics",
+    "sub": "Lab management system",
+    "stack": [
+     "PHP",
+     "MySQL",
+     "PDO",
+     "TFPDF"
+    ],
+    "objective": "A system that runs a lab from booking to result: patients, appointments, tests and results, with an admin dashboard, a technician dashboard and PDF reports.",
+    "role": "The whole system from scratch: database, admin pages, API and PDF reports.",
+    "built": [
+     "34 admin pages: patients, appointments, tests, results, technicians, reports, settings",
+     "8 notification API endpoints: unread counter, mark as read, delete",
+     "Roles (admin, technician, patient) and login-attempt logging",
+     "Arabic PDF reports with TFPDF, plus result downloads with every download logged"
+    ],
+    "facts": [
+     {
+      "v": "34",
+      "k": "admin pages"
+     },
+     {
+      "v": "8",
+      "k": "API endpoints"
+     },
+     {
+      "v": "9",
+      "k": "database tables"
+     },
+     {
+      "v": "11.9",
+      "k": "k lines of PHP"
+     }
+    ],
+    "note": "The repository is private for now, so there is no link."
+   }
+  ]
+ },
+ "metrics": {
+  "eyebrow": "Numbers",
+  "title": "Numbers from the code",
+  "sub": "Every figure here is measured on the code itself.",
+  "items": [
+   {
+    "v": 194,
+    "k": "API endpoints in Logistox"
+   },
+   {
+    "v": 34,
+    "k": "admin pages in Dar Analytics"
+   },
+   {
+    "v": 25,
+    "k": "PDF and Excel reports"
+   },
+   {
+    "v": 3,
+    "k": "delivered systems"
+   }
+  ],
+  "caption": "Three delivered systems, and a fourth in development."
+ },
+ "skills": {
+  "eyebrow": "Skills",
+  "title": "Stack and tools",
+  "groups": [
+   {
+    "t": "Engineering",
+    "items": [
+     "Python · FastAPI",
+     "SQLAlchemy 2 · PostgreSQL",
+     "PHP",
+     "JavaScript · TypeScript",
+     "React",
+     "HTML · CSS",
+     "SQL · MySQL"
+    ]
+   },
+   {
+    "t": "Systems and data",
+    "items": [
+     "REST APIs",
+     "Multi-tenancy and tenant isolation",
+     "User permissions",
+     "Audit logging and backups",
+     "PDF and Excel reporting"
+    ]
+   },
+   {
+    "t": "Financial systems and reporting",
+    "items": [
+     "Double-entry and accounting periods",
+     "Treasury and payroll",
+     "Receivables and collections",
+     "Costing and pricing",
+     "KPIs and management reporting"
+    ]
+   }
+  ]
+ },
+ "path": {
+  "eyebrow": "Path",
+  "title": "The systems I built",
+  "sub": "In the order I built them.",
+  "items": [
+   {
+    "when": "2026",
+    "t": "Daftar Cloud · cloud accounting and ERP platform",
+    "d": "Python · FastAPI · PostgreSQL · React",
+    "tag": "In development"
+   },
+   {
+    "when": "2026",
+    "t": "Logistox · inventory and sales system",
+    "d": "Python · FastAPI · MySQL",
+    "tag": "Current build"
+   },
+   {
+    "when": "2026",
+    "t": "Stock-Movement · warehouse and inventory system",
+    "d": "PHP · MySQL",
+    "tag": "Standalone"
+   },
+   {
+    "when": "2026",
+    "t": "Dar Analytics · lab management system",
+    "d": "PHP · MySQL",
+    "tag": "New"
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Contact",
+  "title": "Start a project",
+  "sub": "Send it from here, or reach me on WhatsApp or email.",
+  "name": "Your name",
+  "email": "Your email",
+  "message": "Message",
+  "send": "Open email with this message",
+  "note": "The message opens ready in your email app.",
+  "cards": [
+   {
+    "label": "WhatsApp",
+    "value": "+20 128 618 7173",
+    "href": "https://wa.me/201286187173"
+   },
+   {
+    "label": "Email",
+    "value": "ujarangel@gmail.com",
+    "href": "mailto:ujarangel@gmail.com"
+   },
+   {
+    "label": "GitHub",
+    "value": "github.com/burnmywallet",
+    "href": "https://github.com/burnmywallet"
+   }
+  ]
+ },
+ "footer": {
+  "built": "React · Tailwind · Framer Motion · GitHub Pages"
+ }
+}
